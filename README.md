@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I'm a passionate **Solutions Architect** and **Clo
 
 Here, you'll find a variety of solutions and projects I've worked on. I believe in open collaboration and I'm excited to share my work with the community. Feel free to explore, use, and enhance these repositories. Let's innovate and build something amazing together!
 
-Happy coding! 😊
+Happy coding!! 😊
 -----------------------------------------------------------------------------------------------------------
 <!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=passadis&size_weight=0&count_weight=1.0)](https://github.com/passadis/github-readme-stats) -->
 
