@@ -37,6 +37,8 @@ Happy coding!! 😊
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=passadis&theme=react&exclude=bicep)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=passadis&theme=material_palenight&exclude=bicep)
 
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
+
 ---
 
 
