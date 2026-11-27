@@ -1,6 +1,15 @@
 
 ![techg](https://github.com/passadis/passadis/assets/53148138/2745ab95-0068-47f0-81bf-0eb6a1fc406b)
 
+---
+<div align="center">
+
+
+[![Microsoft MVP](https://img.shields.io/badge/Microsoft_MVP-Microsoft_Foundry-0028D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://mvp.microsoft.com/en-US/MVP/profile/0dbbdb4a-6420-48d0-99c0-525e5a29044d)
+[![Portfolio](https://img.shields.io/badge/Portfolio-passadis.github.io-3300cc?style=for-the-badge&logo=github&logoColor=white)](https://passadis.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kpassad-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kpassad)
+
+</div>
 
 
 
@@ -26,6 +35,7 @@ Happy coding!! 😊
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=passadis&theme=react&exclude=bicep)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=passadis&theme=material_palenight&exclude=bicep)
 
+---
 
 
 <!--
