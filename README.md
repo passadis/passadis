@@ -1,5 +1,5 @@
+<img width="1188" height="297" alt="kospas" src="https://github.com/user-attachments/assets/5e012636-b4f3-4a34-98a2-4d77d14a26b1" />
 
-![techg](https://github.com/passadis/passadis/assets/53148138/2745ab95-0068-47f0-81bf-0eb6a1fc406b)
 
 ---
 <div align="center">
@@ -18,6 +18,8 @@
 Welcome to my GitHub profile! I'm a passionate **Solutions Architect** and **Cloud Engineer**, deeply immersed in the world of Microsoft Azure. With extensive experience in cloud architecture and a never-ending enthusiasm for learning, I strive to create solutions that are not only robust and scalable but also cutting-edge.
 
 Here, you'll find a variety of solutions and projects I've worked on. I believe in open collaboration and I'm excited to share my work with the community. Feel free to explore, use, and enhance these repositories. Let's innovate and build something amazing together!
+
+
 
 Happy coding!! 😊
 -----------------------------------------------------------------------------------------------------------
