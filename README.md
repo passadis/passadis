@@ -19,6 +19,11 @@ Welcome to my GitHub profile! I'm a passionate **Solutions Architect** and **Clo
 
 Here, you'll find a variety of solutions and projects I've worked on. I believe in open collaboration and I'm excited to share my work with the community. Feel free to explore, use, and enhance these repositories. Let's innovate and build something amazing together!
 
+## Communities & Meetups Leader
+
+[![Azure Innovators Hub](https://img.shields.io/badge/Azure_Innovators_Hub-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://innovators.website)
+[![Global AI Athens](https://img.shields.io/badge/Global_AI_Athens-6C3CE1?style=for-the-badge&logo=meetup&logoColor=white)](https://globalai.gr)
+[![Greek MVP Community](https://img.shields.io/badge/Greek_MVP_Community-0028D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://mvpgreece.gr)
 
 
 Happy coding!! 😊
