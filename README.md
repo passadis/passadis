@@ -15,9 +15,24 @@
 
 # Hello, I'm Konstantinos! 👋
 
-Welcome to my GitHub profile! I'm a passionate **Solutions Architect** and **Cloud Engineer**, deeply immersed in the world of Microsoft Azure. With extensive experience in cloud architecture and a never-ending enthusiasm for learning, I strive to create solutions that are not only robust and scalable but also cutting-edge.
+Architect. Builder. Community Advocate.
 
-Here, you'll find a variety of solutions and projects I've worked on. I believe in open collaboration and I'm excited to share my work with the community. Feel free to explore, use, and enhance these repositories. Let's innovate and build something amazing together!
+I design and deliver **Cloud, AI, and Modern Workplace solutions**, with a strong focus on **Microsoft Azure, Microsoft 365, Copilot, Microsoft Foundry, and enterprise-scale automation.**
+
+While Microsoft technologies are my home base, I approach every challenge with a multi-cloud and platform-agnostic mindset, selecting the right services, patterns, and tools to create secure, scalable, and intelligent solutions.
+
+What you'll find here
+
+- Innovative Cloud Demos with AI Integration
+- Azure Cloud Architectures
+- Microsoft 365 Integrations
+- Automation & DevOps
+- Knowledge & Semantic Search Systems
+- Community and Open-Source Projects
+
+I'm passionate about sharing knowledge, contributing to the community, and exploring what's next in AI-driven development.
+
+Let's build intelligent solutions that make a difference. 🚀
 
 ## Communities & Meetups Leader
 
